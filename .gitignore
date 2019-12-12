@@ -1,0 +1,48 @@
+##########################################################
+#  PureBasic OpenSource Projects, public Wiki:           #
+#  https://github.com/fantaisie-software/purebasic/wiki  #
+##########################################################
+
+## PureBasic
+############
+*.pb.cfg
+*.pbi.cfg
+*.pbp
+project.cfg
+
+## Local Work Files
+###################
+*.lnk
+*.url
+___*
+___*.*
+
+## Binary files
+###############
+*.app
+*.dll
+*.dylib
+*.exe
+*.out
+*.so
+
+# ==============================================================================
+# Common ignore patterns for Windows, Linux and macOS.
+# ==============================================================================
+$RECYCLE.BIN/
+*.stackdump
+*~
+._*
+.AppleDouble
+.directory
+.DS_Store
+.fuse_hidden*
+.LSOverride
+.nfs*
+.Trash-*
+[Dd]esktop.ini
+ehthumbs.db
+ehthumbs_vista.db
+Icon
+Thumbs.db
+Thumbs.db:encryptable

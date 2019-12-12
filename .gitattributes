@@ -1,0 +1,61 @@
+##########################################################
+#  PureBasic OpenSource Projects, public Wiki:           #
+#  https://github.com/fantaisie-software/purebasic/wiki  #
+##########################################################
+
+* text=auto
+
+## Wiki Configurations
+######################
+.editorconfig    text eol=lf
+.gitattributes   text eol=lf
+.gitignore       text eol=lf
+
+## Documentation Files
+######################
+*.adoc   text
+*.md     text
+*.txt    text
+
+## Shell Scripts
+################
+*.bat    text eol=crlf
+*.sh     text eol=lf
+*.bash   text eol=lf
+
+## PureBasic Files
+##################
+[attr]PureBasic text linguist-language=PureBasic
+*.cfg   text linguist-generated=true
+*.pb    PureBasic
+*.pbf   PureBasic
+*.pbi   PureBasic
+*.pbp   linguist-language=XML linguist-generated=true
+
+## Images & Graphics Files
+##########################
+*.gif    binary
+*.jpeg   binary
+*.jpg    binary
+*.pdf    binary
+*.pdn    binary
+*.png    binary
+*.psd    binary
+*.svg    binary
+*.svgz   binary
+*.wbmp   binary
+*.webp   binary
+
+## Zip/Archives
+###############
+*.7z    binary
+*.zip   binary
+
+## Binary files
+###############
+*.app     binary
+*.dll     binary
+*.dylib   binary
+*.exe     binary
+*.out     binary
+*.so      binary
