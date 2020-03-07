@@ -16,7 +16,6 @@ Info, tips and troubleshooting on compiling the PureBasic IDE under Microsoft Wi
         - [Windows 7 SDK](#windows-7-sdk)
         - [Windows 10 SDK](#windows-10-sdk)
     - [Unix and GNU Tools](#unix-and-gnu-tools)
-        - [UnxUtils](#unxutils)
 - [Troubleshooting](#troubleshooting)
     - [Windows 7 SDK Installation](#windows-7-sdk-installation)
     - [Installation Order Matters](#installation-order-matters)
@@ -110,7 +109,7 @@ The SDk used by [PureBasic Team] to build the IDE is the __Windows SDK for Windo
 
 ## Unix and GNU Tools
 
-Because the build system relies on a Makefile, you'll also need to make available on your [PATH] some Unix/Linux shell command and GNU tools, ported to Windows executables:
+Because the build system relies on a Makefile, you'll also need to make available on your [PATH] some Unix shell command and GNU tools, ported to Windows executables:
 
 - GNU Make
 - cp
@@ -119,31 +118,13 @@ Because the build system relies on a Makefile, you'll also need to make availabl
 - touch
 - zip
 
-### UnxUtils
+[@ChrisRfr] has selected all the required utilities from the [GnuWin] project and collected them in an _ad hoc_ Zip package, available from this Wiki:
 
-The Unix and GNU tools used by [PureBasic Team] to build the IDE are those found in the [UnxUtils] package.
+- [`UnixTools-4-Win.zip`][UnixTools-4-Win.zip]
 
-- [UnxUtils download page]
+Download the Zip archive, unpack it and add it to your [PATH]  (full instructions inside the Zip file).
 
-These tools are known to work without problems under Windows and with the build system of this project.
-
-There have been numerous ports of these tools for Windows in the course of time, but not all of them are able (or even intended) to handle correctly Windows path, especially GNU Make ports.
-UnxUtils was one of the few fully-native Win32 ports of these tools, when it was originally published.
-
-Today many viable alternatives to UnxUtils are available, and you are free to use whichever tools you feel comfortable with.
-
-
-> __WARNING__ — The [UnxUtils] package is very old (1999-2000) and you should avoid adding it permanently to your system [PATH].
-> Its usage recommendation is limited to the context of building the IDE, and therefore just adding the [UnxUtils] to the PATH of the CMD session used to build the IDE.
->
-> Also, the [UnxUtils] package contains 118 executables, between shell commands and GNU tools, some of them having the same name of native CMD commands, which they end up replacing entirely.
-> Besides, only the six commands and tools mentioned above are required for building the IDE, out of the 118 binaries of the package (123 if you also downloaded `UnxUpdates.zip`).
-
-<!-- separator -->
-
-> __NOTE__ — [@ChrisRfr] is currently preparing an _ad hoc_ Zip archive containing only the commands and tools required for building the IDE, carefully selected from more recent packages, and tested for compatibility.
->
-> The Zip archive will soon be made available for download on this Wiki.
+> __NOTE__ — The [GnuWin] utilities selected by [@ChrisRfr] are a better alternative to the [UnxUtils] package, which is very old (1999-2000) and contains many others tools (118 executables) which are not required to build the PureBasic IDE, some of them having the same name of native CMD commands, which they end up replacing entirely.
 
 -------------------------------------------------------------------------------
 
@@ -231,12 +212,17 @@ Links to relevant discussions on the PureBasic Forums.
 
 <!-- 3rd party tools -->
 
-[UnxUtils]: http://unxutils.sourceforge.net "Visit UnxUtils website"
+[GnuWin]: http://gnuwin32.sourceforge.net/ "Visit the website of the GnuWin project at SourceForge"
 [UnxUtils download page]: https://sourceforge.net/projects/unxutils/
+[UnxUtils]: http://unxutils.sourceforge.net "Visit UnxUtils website"
 
 <!-- references -->
 
 [PATH]: https://en.wikipedia.org/wiki/PATH_(variable) "See Wikipedia page on 'PATH (variable)'"
+
+<!-- Downloads -->
+
+[UnixTools-4-Win.zip]: https://github.com/fantaisie-software/purebasic/wiki/UnixTools-4-Win.zip "Download the ZIP file with the GNU dependencies for Windows"
 
 <!-- MSVS -->
 
