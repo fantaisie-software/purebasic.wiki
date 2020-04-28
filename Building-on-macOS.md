@@ -1,6 +1,6 @@
 # Introduction
 
-The following script allows you to compile a new PureBasic IDE on MacOS. You don't need to install Git or download anything. Simply start the script and it will download the IDE sourcecode from GitHub's master branch, compile a new IDE and start the new IDE.
+The following script allows you to compile a new PureBasic IDE on MacOS. You don't need to use Git or download anything manually. Simply start the script and it will download the IDE sourcecode from GitHub's master branch, compile a new IDE and start the new IDE.
 
 # System Requirements
 
