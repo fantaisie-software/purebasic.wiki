@@ -12,16 +12,14 @@ https://www.purebasic.fr/english/viewtopic.php?f=24&t=75178
 - Please copy the following script code into TextEdit and save it (for example as ~/CompilePureBasicIDE.bash)
 - The script needs to know the path to a working PureBasic installation on your Mac. You have 3 ways to do this:
   1. Change the Variable _PBAppFolder_ to contain the path to your PureBasic folder containing the PureBasic app.
-  2. When starting the script, specify the path to your PureBasic folder containing the PureBasic app.
+  2. When starting the script, specify the path to your PureBasic folder containing the PureBasic app behind the script name:
+     `./CompilePureBasicIDE.bash /Path_to_your_PureBasic_folder`
   3. You may start the script without any change: in this case you will be prompted for the path.
 - In specifiying your working PureBasic installation you also determine whether you will compile a 32 bit or 64 bit version of your new IDE. The compilation of a 32 bit version requires an Xcode version of 9 or lower because Apple removed the compilation of 32 bit programs in Xcode 10 or higher.
 - Start your Terminal.app
-- Change into your home folder
-  - cd ~
-- Start the script:
-  - ./CompilePureBasicIDE.bash
-- If the error message "-bash: ./CompilePureBasicIDE.bash: /bin/bash: bad interpreter: Operation not permitted" should be displayed, you have to disable the automatically generated quarantine of your script file:
-  - xattr -d com.apple.quarantine CompilePureBasicIDE.bash
+- Change into your home folder: `cd ~`
+- Start the script: `./CompilePureBasicIDE.bash`
+- If the error message "-bash: ./CompilePureBasicIDE.bash: /bin/bash: bad interpreter: Operation not permitted" should be displayed, you have to disable the automatically generated quarantine of your script file: `xattr -d com.apple.quarantine CompilePureBasicIDE.bash`
 - The newly compiled file PureBasic.app will be located in your home directory in the new folder PureBasic-IDE/PBv.nn-xyy where v.nn denotes the current IDE version and xyy denotes the x86 (32 bit) or x64 (64 bit) version of your IDE. Your old PureBasic.app will not be overwritten and remains intact.
 - After a successful compilation the newly compiled IDE will be started automatically.
 
