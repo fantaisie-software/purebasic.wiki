@@ -4,7 +4,7 @@ The following script allows you to compile a new PureBasic IDE on MacOS. You don
 
 # System Requirements
 
-The script was tested to work on **MacOS Mavericks**, **El Capitan**, **High Sierra**, **Mojave** and **Catalina**. However, currently I would advise to don't compile the PureBasic IDE on **Mojave** or **Catalina** because of a weird shift behaviour bug in the editor which always shifts the source code about 4 characters to the left whenever pressing the 'Enter' key. This is the bug posting in the PureBasic forum:
+The script was tested to work on **MacOS Mavericks**, **El Capitan**, **High Sierra**, **Mojave** and **Catalina**. However, currently I would advise to don't compile the PureBasic IDE on **Mojave** or **Catalina** because of a weird shift behaviour bug in the editor which always shifts the source code about 4 characters to the left whenever pressing the 'Enter' key. You may take a look into the bug report in the PureBasic forum:
 https://www.purebasic.fr/english/viewtopic.php?f=24&t=75178
 
 # Compilation of a new PureBasic IDE
