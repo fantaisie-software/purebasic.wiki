@@ -26,7 +26,7 @@ Download the Zip archive, unpack it and add it to your [PATH]  (full instruction
 
 <!-- Downloads -->
 
-[UnixTools-4-Win.zip]: https://github.com/fantaisie-software/purebasic/wiki/UnixTools-4-Win.zip "Download the ZIP file with the GNU dependencies for Windows"
+[UnixTools-4-Win.zip]: https://linkify.me/z7UVv5l "Download the ZIP file with the GNU dependencies for Windows"
 
 <!-- people -->
 
